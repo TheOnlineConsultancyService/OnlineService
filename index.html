@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Online Consultancy Services | Birth Certificate Experts</title>
+  <meta name="description" content="Fast, hassle-free online consultancy for Birth Certificate registration, child name addition, spelling corrections, and official documentation in India." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy-950: #0a192f;
+      --navy-900: #0f2544;
+      --navy-800: #16335b;
+      --emerald-600: #059669;
+      --emerald-500: #10b981;
+      --emerald-100: #d1fae5;
+      --gold-500: #d97706;
+      --gold-100: #fef3c7;
+      --slate-50: #f8fafc;
+      --slate-100: #f1f5f9;
+      --slate-200: #e2e8f0;
+      --slate-600: #475569;
+      --slate-700: #334155;
+      --slate-900: #0f172a;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--slate-700);
+      background-color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6, .navbar-brand {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--navy-950);
+    }
+
+    /* Custom Utility Colors */
+    .bg-navy {
+      background-color: var(--navy-950) !important;
+    }
+    .bg-navy-gradient {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 60%, #103252 100%);
+    }
+    .text-navy {
+      color: var(--navy-950) !important;
+    }
+    .text-emerald {
+      color: var(--emerald-600) !important;
+    }
+    .bg-emerald-soft {
+      background-color: var(--emerald-100);
+      color: var(--emerald-600);
+    }
+    .bg-gold-soft {
+      background-color: var(--gold-100);
+      color: var(--gold-500);
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--slate-200);
+      transition: box-shadow 0.25s ease;
+    }
+    .navbar.scrolled {
+      box-shadow: 0 10px 30px rgba(10, 25, 47, 0.08);
+    }
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--navy-950), var(--emerald-600));
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+    .nav-link {
+      font-weight: 500;
+      color: var(--slate-700) !important;
+      padding: 0.5rem 0.9rem !important;
+      transition: color 0.2s ease;
+    }
+    .nav-link:hover, .nav-link.active {
+      color: var(--emerald-600) !important;
+    }
+
+    /* Buttons */
+    .btn-emerald {
+      background-color: var(--emerald-600);
+      border-color: var(--emerald-600);
+      color: #fff;
+      font-weight: 600;
+      border-radius: 10px;
+      padding: 0.7rem 1.4rem;
+      transition: all 0.25s ease;
+    }
+    .btn-emerald:hover {
+      background-color: #047857;
+      border-color: #047857;
+      color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(5, 150, 105, 0.28);
+    }
+    .btn-navy {
+      background-color: var(--navy-950);
+      border-color: var(--navy-950);
+      color: #fff;
+      font-weight: 600;
+      border-radius: 10px;
+      padding: 0.7rem 1.4rem;
+      transition: all 0.25s ease;
+    }
+    .btn-navy:hover {
+      background-color: var(--navy-800);
+      border-color: var(--navy-800);
+      color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(10, 25, 47, 0.25);
+    }
+    .btn-outline-light-custom {
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+      color: #fff;
+      font-weight: 600;
+      border-radius: 10px;
+      padding: 0.7rem 1.4rem;
+      transition: all 0.25s ease;
+    }
+    .btn-outline-light-custom:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      border-color: #fff;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      position: relative;
+      padding: 5.5rem 0 4.5rem;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: "";
+      position: absolute;
+      top: -120px;
+      right: -120px;
+      width: 460px;
+      height: 460px;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.18) 0%, rgba(16, 185, 129, 0) 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #a7f3d0;
+      padding: 0.45rem 1rem;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+    .hero-trust-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 20px;
+      backdrop-filter: blur(8px);
+      padding: 2rem;
+    }
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #e2e8f0;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    /* Section Spacing */
+    .section-padding {
+      padding: 5rem 0;
+    }
+    .section-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--emerald-600);
+      background-color: var(--emerald-100);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    /* Stats Bar */
+    .stats-wrapper {
+      margin-top: -2.5rem;
+      position: relative;
+      z-index: 5;
+    }
+    .stats-card {
+      background: #fff;
+      border-radius: 18px;
+      border: 1px solid var(--slate-200);
+      box-shadow: 0 20px 45px rgba(10, 25, 47, 0.08);
+      padding: 2rem 1.5rem;
+    }
+    .stat-number {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 2.25rem;
+      font-weight: 800;
+      color: var(--navy-950);
+      line-height: 1.1;
+    }
+    .stat-divider {
+      border-right: 1px solid var(--slate-200);
+    }
+    @media (max-width: 767.98px) {
+      .stat-divider {
+        border-right: none;
+        border-bottom: 1px solid var(--slate-200);
+        padding-bottom: 1.25rem;
+      }
+      .stats-wrapper {
+        margin-top: -1.5rem;
+      }
+    }
+
+    /* Service Cards */
+    .service-card {
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 16px;
+      padding: 1.75rem;
+      height: 100%;
+      transition: all 0.25s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--emerald-500);
+      box-shadow: 0 18px 35px rgba(10, 25, 47, 0.08);
+    }
+    .service-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    /* Timeline / How It Works */
+    .step-card {
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 16px;
+      padding: 1.75rem 1.5rem;
+      height: 100%;
+      position: relative;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .step-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 28px rgba(10, 25, 47, 0.06);
+    }
+    .step-number {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--navy-950);
+      color: #fff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    /* Why Us Feature Box */
+    .feature-item {
+      display: flex;
+      gap: 1rem;
+      padding: 1.1rem;
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 14px;
+      transition: border-color 0.2s ease;
+    }
+    .feature-item:hover {
+      border-color: var(--emerald-500);
+    }
+    .feature-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--emerald-100);
+      color: var(--emerald-600);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    /* Testimonials */
+    .testimonial-card {
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 16px;
+      padding: 1.75rem;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .avatar-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--navy-950);
+      color: #fff;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    /* FAQ Accordion */
+    .accordion-item {
+      border: 1px solid var(--slate-200) !important;
+      border-radius: 14px !important;
+      margin-bottom: 0.85rem;
+      overflow: hidden;
+    }
+    .accordion-button {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      color: var(--navy-950);
+      padding: 1.15rem 1.35rem;
+      background-color: #fff;
+    }
+    .accordion-button:not(.collapsed) {
+      color: var(--emerald-600);
+      background-color: #f0fdf4;
+      box-shadow: none;
+    }
+    .accordion-button:focus {
+      box-shadow: none;
+    }
+
+    /* Contact Section */
+    .contact-card {
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 18px;
+      padding: 2rem;
+      box-shadow: 0 12px 30px rgba(10, 25, 47, 0.05);
+    }
+    .form-control, .form-select {
+      border-radius: 10px;
+      padding: 0.7rem 0.95rem;
+      border-color: var(--slate-200);
+    }
+    .form-control:focus, .form-select:focus {
+      border-color: var(--emerald-600);
+      box-shadow: 0 0 0 0.2rem rgba(5, 150, 105, 0.15);
+    }
+
+    /* Floating WhatsApp Button */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 1050;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background-color: #25d366;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.9rem;
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.45);
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .whatsapp-float:hover {
+      color: #fff;
+      transform: scale(1.08);
+      box-shadow: 0 14px 30px rgba(37, 211, 102, 0.55);
+    }
+    .wa-popup {
+      position: fixed;
+      bottom: 96px;
+      right: 24px;
+      z-index: 1050;
+      width: 280px;
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 16px;
+      box-shadow: 0 18px 40px rgba(10, 25, 47, 0.16);
+      padding: 1rem;
+      display: none;
+      animation: fadeUp 0.2s ease;
+    }
+    .wa-popup.show {
+      display: block;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .wa-option {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.65rem 0.75rem;
+      border-radius: 12px;
+      text-decoration: none;
+      color: var(--navy-950);
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      transition: all 0.2s ease;
+    }
+    .wa-option:hover {
+      background: #f0fdf4;
+      border-color: #25d366;
+      color: var(--navy-950);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--navy-950);
+      color: #cbd5e1;
+    }
+    footer a {
+      color: #cbd5e1;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Sticky Bootstrap Navbar -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg sticky-top py-2">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <span class="brand-icon"><i class="bi bi-file-earmark-check-fill"></i></span>
+        <div class="lh-sm">
+          <div class="fw-bold fs-6 text-navy">The Online Consultancy</div>
+          <small class="text-muted fw-medium" style="font-size: 0.72rem; letter-spacing: 0.04em;">SERVICES & DOCUMENTATION</small>
+        </div>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how-it-works">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#why-us">Why Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="d-flex gap-2">
+          <button type="button" onclick="toggleWaPopup()" class="btn btn-emerald btn-sm px-3 py-2 d-inline-flex align-items-center gap-2">
+            <i class="bi bi-whatsapp"></i> WhatsApp Us
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 2. Hero Section -->
+  <header id="home" class="hero-section bg-navy-gradient text-white">
+    <div class="container position-relative">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <div class="hero-badge">
+            <i class="bi bi-patch-check-fill"></i> Trusted by 400+ Indian Families
+          </div>
+          <h1 class="display-5 fw-bold text-white mb-3 lh-sm">
+            Fast, Hassle-Free Birth Certificate &amp; Correction Services
+          </h1>
+          <p class="lead text-light opacity-75 mb-4" style="max-width: 600px;">
+            We specialize exclusively in <strong>New Birth Certificate Registration</strong>, <strong>Birth Certificate Corrections</strong>, <strong>Child Name Addition</strong>, and <strong>Late Registration</strong> — 100% online with dedicated Hindi &amp; English support.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3 mb-4">
+            <a href="#contact" class="btn btn-emerald btn-lg px-4 d-inline-flex align-items-center gap-2">
+              <i class="bi bi-arrow-right-circle-fill"></i> Apply Now
+            </a>
+            <a href="https://wa.me/918587092459?text=Hello%20The%20Online%20Consultancy%20Services%2C%20I%20need%20help%20with%20a%20Birth%20Certificate%20or%20Correction." target="_blank" rel="noopener" class="btn btn-outline-light-custom btn-lg px-4 d-inline-flex align-items-center gap-2">
+              <i class="bi bi-whatsapp text-success"></i> +91 8587092459
+            </a>
+            <a href="https://wa.me/918588928692?text=Hello%20The%20Online%20Consultancy%20Services%2C%20I%20need%20help%20with%20a%20Birth%20Certificate%20or%20Correction." target="_blank" rel="noopener" class="btn btn-outline-light-custom btn-lg px-4 d-inline-flex align-items-center gap-2">
+              <i class="bi bi-whatsapp text-success"></i> +91 8588928692
+            </a>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2">
+            <span class="trust-pill"><i class="bi bi-shield-check text-success"></i> 100% Verified Guidance</span>
+            <span class="trust-pill"><i class="bi bi-lightning-charge-fill text-warning"></i> Quick Turnaround</span>
+            <span class="trust-pill"><i class="bi bi-lock-fill text-info"></i> Secure & Confidential</span>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="hero-trust-card">
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div class="rounded-3 bg-emerald-soft p-3 fs-4">
+                <i class="bi bi-clipboard2-check-fill"></i>
+              </div>
+              <div>
+                <h5 class="text-white mb-0 fw-bold">Quick Application Check</h5>
+                <small class="text-light opacity-75">Accuracy-first filing before portal submission</small>
+              </div>
+            </div>
+
+            <ul class="list-unstyled mb-4 d-grid gap-3">
+              <li class="d-flex align-items-start gap-2 text-light">
+                <i class="bi bi-check-circle-fill text-success mt-1"></i>
+                <span><strong>New Registration:</strong> Hospital or home birth documentation guidance</span>
+              </li>
+              <li class="d-flex align-items-start gap-2 text-light">
+                <i class="bi bi-check-circle-fill text-success mt-1"></i>
+                <span><strong>Name Addition:</strong> Add your child's official name to unnamed certificates</span>
+              </li>
+              <li class="d-flex align-items-start gap-2 text-light">
+                <i class="bi bi-check-circle-fill text-success mt-1"></i>
+                <span><strong>Spelling Check:</strong> Double verification of child & parents' names before filing</span>
+              </li>
+            </ul>
+
+            <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.08); border-left: 4px solid var(--emerald-500);">
+              <small class="text-light d-block">
+                <i class="bi bi-info-circle-fill text-warning me-1"></i>
+                <strong>Portal Notice:</strong> Inform us 5 minutes prior to payment so our portal session is ready for immediate processing.
+              </small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. Animated Stats Counter Section -->
+  <section class="stats-wrapper">
+    <div class="container">
+      <div class="stats-card">
+        <div class="row text-center g-4">
+          <div class="col-6 col-md-4 stat-divider">
+            <div class="stat-number" data-target="400" data-suffix="+">457</div>
+            <div class="text-muted fw-medium mt-1">Happy Customers</div>
+          </div>
+          
+          <div class="col-6 col-md-4 stat-divider">
+            <div class="stat-number" data-target="100" data-suffix="%">457</div>
+            <div class="text-muted fw-medium mt-1">Verified Process</div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="stat-number">24/7</div>
+            <div class="text-muted fw-medium mt-1">Fast Support</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Services Section -->
+  <section id="services" class="section-padding">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+        <span class="section-label">Our Services</span>
+        <h2 class="fw-bold mb-3">Birth Certificates &amp; Corrections Only</h2>
+        <p class="text-muted mb-0">We focus exclusively on Birth Certificate registration and corrections so your application is handled with complete accuracy and care.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="service-card">
+            <div class="service-icon bg-emerald-soft">
+              <i class="bi bi-file-earmark-plus-fill"></i>
+            </div>
+            <h5 class="fw-bold mb-2">New Birth Certificate Registration</h5>
+            <p class="text-muted mb-0">End-to-end assistance in preparing and filing new birth certificate applications accurately for hospital or home births without unnecessary delays.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="service-card">
+            <div class="service-icon bg-primary bg-opacity-10 text-primary">
+              <i class="bi bi-pencil-square"></i>
+            </div>
+            <h5 class="fw-bold mb-2">Birth Certificate Correction</h5>
+            <p class="text-muted mb-0">Accurate corrections for name spelling, father's or mother's name, date of birth, address, gender, and other details with pre-submission draft verification.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="service-card">
+            <div class="service-icon bg-gold-soft">
+              <i class="bi bi-person-plus-fill"></i>
+            </div>
+            <h5 class="fw-bold mb-2">Child Name Addition in Birth Certificate</h5>
+            <p class="text-muted mb-0">Easily add your child's official name to an existing birth certificate that was originally issued without a name.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="service-card">
+            <div class="service-icon bg-danger bg-opacity-10 text-danger">
+              <i class="bi bi-clock-history"></i>
+            </div>
+            <h5 class="fw-bold mb-2">Late / Delayed Birth Certificate Registration</h5>
+            <p class="text-muted mb-0">Dedicated guidance for delayed birth certificate registrations requiring supporting proofs, documentation preparation, and portal filing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Services Section -->
+  <section id="services" class="section-padding">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+        <span class="section-label">Our Services</span>
+        <h2 class="fw-bold mb-3">Complete Birth Certificate & Documentation Support</h2>
+        <p class="text-muted mb-0">Whether you are registering a newborn or fixing an old record, we handle the paperwork guidance smoothly and accurately.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card">
+            <div class="service-icon bg-emerald-soft">
+              <i class="bi bi-file-earmark-plus-fill"></i>
+            </div>
+            <h5 class="fw-bold mb-2">New Birth Certificate Registration</h5>
+            <p class="text-muted mb-0">End-to-end assistance in preparing and filing new birth certificate applications accurately without delays.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card">
+            <div class="service-icon bg-gold-soft">
+              <i class="bi bi-person-plus-fill"></i>
+            </div>
+            <h5 class="fw-bold mb-2">Child Name Addition</h5>
+            <p class="text-muted mb-0">Easily add your child's official name to an existing birth certificate that was originally issued without a name.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card">
+            <div class="service-icon bg-primary bg-opacity-10 text-primary">
+              <i class="bi bi-pencil-square"></i>
+            </div>
+            <h5 class="fw-bold mb-2">Name & Detail Corrections</h5>
+            <p class="text-muted mb-0">Fix spelling mistakes in child's name, father's/mother's name, date of birth, or place of birth with verified drafts.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card">
+            <div class="service-icon bg-danger bg-opacity-10 text-danger">
+              <i class="bi bi-clock-history"></i>
+            </div>
+            <h5 class="fw-bold mb-2">Late Birth Registration Assistance</h5>
+            <p class="text-muted mb-0">Guided documentation support for delayed registrations requiring affidavits, supporting proofs, and official review.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card">
+            <div class="service-icon bg-info bg-opacity-10 text-info">
+              <i class="bi bi-cloud-arrow-down-fill"></i>
+            </div>
+            <h5 class="fw-bold mb-2">Duplicate / Digital Copy Retrieval</h5>
+            <p class="text-muted mb-0">Lost your original certificate? We help you locate, apply for, and obtain an official duplicate or digital copy.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="service-card">
+            <div class="service-icon bg-secondary bg-opacity-10 text-secondary">
+              <i class="bi bi-shield-fill-check"></i>
+            </div>
+            <h5 class="fw-bold mb-2">Document Verification & Consultation</h5>
+            <p class="text-muted mb-0">Pre-submission spelling checks and expert guidance on required documents before you proceed with any application.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. How It Works Section -->
+  <section id="how-it-works" class="section-padding" style="background-color: var(--slate-50);">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+        <span class="section-label">Simple Process</span>
+        <h2 class="fw-bold mb-3">How It Works in 4 Easy Steps</h2>
+        <p class="text-muted mb-0">A transparent, quick, and accuracy-focused process designed for busy families.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card">
+            <span class="step-number">1</span>
+            <h5 class="fw-bold mb-2">Share Your Details</h5>
+            <p class="text-muted small mb-0">Contact us via WhatsApp or our inquiry form with your requirement (new certificate, name addition, or correction).</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card">
+            <span class="step-number">2</span>
+            <h5 class="fw-bold mb-2">Document & Spelling Review</h5>
+            <p class="text-muted small mb-0">We review your documents and send a draft for you to verify the exact spelling of all names and dates.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card">
+            <span class="step-number" style="background: var(--emerald-600);">3</span>
+            <h5 class="fw-bold mb-2">Confirmation & Payment</h5>
+            <p class="text-muted small mb-0">Once verified, inform us <strong>5 minutes before payment</strong> so we can log in to the portal session promptly for your filing.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card">
+            <span class="step-number">4</span>
+            <h5 class="fw-bold mb-2">Filing & Delivery</h5>
+            <p class="text-muted small mb-0">We complete your application submission promptly and share updates until your certificate is delivered.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Why Choose Us Section -->
+  <section id="why-us" class="section-padding">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5">
+          <span class="section-label">Why Choose Us</span>
+          <h2 class="fw-bold mb-3">Built on Accuracy, Speed & Trust</h2>
+          <p class="text-muted mb-4">
+            We understand how important an error-free birth certificate is for your child's school admission, passport, and Aadhaar. That's why we verify every single letter before submission.
+          </p>
+          <a href="#contact" class="btn btn-navy d-inline-flex align-items-center gap-2">
+            <i class="bi bi-chat-dots-fill"></i> Talk to a Consultant
+          </a>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <div class="feature-item">
+                <div class="feature-icon"><i class="bi bi-eye-fill"></i></div>
+                <div>
+                  <h6 class="fw-bold mb-1">Transparent Process</h6>
+                  <p class="text-muted small mb-0">Clear step-by-step updates from document check to final submission.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-sm-6">
+              <div class="feature-item">
+                <div class="feature-icon"><i class="bi bi-person-badge-fill"></i></div>
+                <div>
+                  <h6 class="fw-bold mb-1">Dedicated Support</h6>
+                  <p class="text-muted small mb-0">Direct consultant assistance on WhatsApp & phone whenever you need it.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-sm-6">
+              <div class="feature-item">
+                <div class="feature-icon"><i class="bi bi-currency-rupee"></i></div>
+                <div>
+                  <h6 class="fw-bold mb-1">Zero Hidden Fees</h6>
+                  <p class="text-muted small mb-0">Upfront, honest consultancy charges with no surprise costs later.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-sm-6">
+              <div class="feature-item">
+                <div class="feature-icon"><i class="bi bi-spellcheck"></i></div>
+                <div>
+                  <h6 class="fw-bold mb-1">Spelling Accuracy Check</h6>
+                  <p class="text-muted small mb-0">Every name and detail is confirmed with you before portal submission.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="feature-item">
+                <div class="feature-icon"><i class="bi bi-translate"></i></div>
+                <div>
+                  <h6 class="fw-bold mb-1">Fast Hindi & English Support</h6>
+                  <p class="text-muted small mb-0">Communicate comfortably in Hindi or English — we make official documentation simple for every family across India.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Testimonials Section -->
+  <section id="testimonials" class="section-padding" style="background-color: var(--slate-50);">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+        <span class="section-label">Testimonials</span>
+        <h2 class="fw-bold mb-3">Trusted by 400+ Happy Families</h2>
+        <p class="text-muted mb-0">Real experiences from parents who relied on us for smooth birth certificate documentation.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div>
+              <div class="text-warning mb-3">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <p class="text-muted mb-4">
+                "We needed to add our daughter's name to her birth certificate urgently for school admission. The team verified every spelling carefully and guided us smoothly over WhatsApp."
+              </p>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+              <div class="avatar-circle">RS</div>
+              <div>
+                <div class="fw-bold text-navy">Rahul Sharma</div>
+                <small class="text-muted">Noida, UP</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div>
+              <div class="text-warning mb-3">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <p class="text-muted mb-4">
+                "There was a minor spelling error in my name on my son's certificate. The Online Consultancy Services fixed the documentation process quickly with zero stress."
+              </p>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+              <div class="avatar-circle" style="background: var(--emerald-600);">PV</div>
+              <div>
+                <div class="fw-bold text-navy">Priya Verma</div>
+                <small class="text-muted">Jaipur, Rajasthan</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="testimonial-card">
+            <div>
+              <div class="text-warning mb-3">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+              </div>
+              <p class="text-muted mb-4">
+                "Very polite and responsive support in both Hindi and English. They kept me informed at every step and processed our new birth certificate application without any hassle."
+              </p>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+              <div class="avatar-circle" style="background: var(--navy-800);">AK</div>
+              <div>
+                <div class="fw-bold text-navy">Amit Kulkarni</div>
+                <small class="text-muted">Pune, Maharashtra</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Interactive FAQ Accordion -->
+  <section id="faq" class="section-padding">
+    <div class="container">
+      <div class="text-center mx-auto mb-5" style="max-width: 680px;">
+        <span class="section-label">FAQ</span>
+        <h2 class="fw-bold mb-3">Frequently Asked Questions</h2>
+        <p class="text-muted mb-0">Quick answers about required documents, spelling checks, payment policy, and turnaround time.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  What documents are generally required for a Birth Certificate?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  Typically, you will need the hospital discharge summary or birth slip, parents' Aadhaar cards (or valid ID proofs), and marriage certificate/address proof where applicable. For name additions or corrections, a copy of the existing birth certificate is required.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  What is your payment policy?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  Payment is required prior to filing your application on the portal. Please inform us <strong>5 minutes before making the payment</strong> so we can log in and keep the portal session active for immediate processing.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  How do you ensure there are no spelling mistakes?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  Before final submission, we share the exact details/draft with you on WhatsApp for confirmation. We only submit once you have reviewed and approved the spelling of the child's name, parents' names, and date of birth.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  Can I add my child's name to an already issued birth certificate?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  Yes! Many hospitals issue initial certificates without the baby's name. We help you complete the Child Name Addition application quickly and accurately.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                  How long does the process usually take?
+                </button>
+              </h2>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body text-muted">
+                  Application preparation and filing are usually completed promptly on the same day after document verification and payment. Final certificate issuance depends on the respective municipal authority/portal timeline.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Contact & Inquiry Section -->
+  <section id="contact" class="section-padding" style="background-color: var(--slate-50);">
+    <div class="container">
+      <div class="text-center mx-auto mb-12" style="max-width: 680px;">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="fw-bold mb-3">Start Your Application Today</h2>
+        <p class="text-muted mb-0">Fill out the inquiry form below or message us directly on WhatsApp for fast assistance.</p>
+      </div>
+
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-12">
+          <div class="contact-card h-100">
+            <h4 class="fw-bold mb-4">Send an Inquiry</h4>
+            <form id="inquiryForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label fw-medium">Full Name *</label>
+                  <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required />
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="phone" class="form-label fw-medium">Phone / WhatsApp Number *</label>
+                  <input type="tel" class="form-control" id="phone" placeholder="+91 8587092459" pattern="[0-9+\s-]{10,15}" required />
+                  <div class="invalid-feedback">Please enter a valid 10-digit phone number.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="service" class="form-label fw-medium">Service Needed *</label>
+                  <select class="form-select" id="service" required>
+                    <option value="" selected disabled>Choose a service...</option>
+                    <option value="New Birth Certificate Registration">New Birth Certificate Registration</option>
+                    <option value="Birth Certificate Correction">Birth Certificate Correction (Name, Parents, DOB, Address, Gender)</option>
+                    <option value="Child Name Addition in Birth Certificate">Child Name Addition in Birth Certificate</option>
+                    <option value="Late / Delayed Birth Certificate Registration">Late / Delayed Birth Certificate Registration</option>
+                  </select>
+                  <div class="invalid-feedback">Please select the service you need.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="message" class="form-label fw-medium">Message / Details</label>
+                  <textarea class="form-control" id="message" rows="4" placeholder="Briefly describe your requirement (e.g., child's age, correction needed, city/state)..."></textarea>
+                </div>
+
+                <div class="col-12">
+                  <button type="submit" class="btn btn-emerald w-100 py-3 d-inline-flex align-items-center justify-content-center gap-2">
+                    <i class="bi bi-send-fill"></i> Submit Inquiry
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Footer -->
+  <footer class="pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <span class="brand-icon"><i class="bi bi-file-earmark-check-fill"></i></span>
+            <span class="fw-bold fs-5 text-white">The Online Consultancy Services</span>
+          </div>
+          <p class="small text-light opacity-75 mb-0">
+            Helping Indian families with fast, accurate, and hassle-free Birth Certificate registration, name addition, and spelling corrections online.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h6 class="text-white fw-bold mb-3">Quick Links</h6>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h6 class="text-white fw-bold mb-3">Our Services</h6>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><a href="#services">New Birth Certificate</a></li>
+            <li><a href="#services">Birth Certificate Correction</a></li>
+            <li><a href="#services">Child Name Addition</a></li>
+            <li><a href="#services">Late Birth Registration</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h6 class="text-white fw-bold mb-3">WhatsApp Support</h6>
+          <ul class="list-unstyled small d-grid gap-2 mb-3">
+            <li><a href="https://wa.me/918587092459" target="_blank" rel="noopener"><i class="bi bi-whatsapp text-success me-2"></i>+91 8587092459</a></li>
+            <li><a href="https://wa.me/918588928692" target="_blank" rel="noopener"><i class="bi bi-whatsapp text-success me-2"></i>+91 8588928692</a></li>
+          </ul>
+          <p class="small text-light opacity-75 mb-0">
+            Private consultancy for Birth Certificates &amp; Corrections. Not a government department.
+          </p>
+        </div>
+      </div>
+  <!-- Dual-Number Floating WhatsApp Widget -->
+  <div id="waPopup" class="wa-popup" aria-live="polite">
+    <div class="d-flex justify-content-between align-items-center mb-2">
+      <h6 class="fw-bold mb-0 text-navy"><i class="bi bi-whatsapp text-success me-1"></i> Start WhatsApp Chat</h6>
+      <button type="button" class="btn-close btn-sm" onclick="toggleWaPopup()" aria-label="Close"></button>
+    </div>
+    <p class="small text-muted mb-3">Choose a WhatsApp number to connect with our team:</p>
+    <div class="d-grid gap-2">
+      <a href="https://wa.me/918587092459?text=Hello%20The%20Online%20Consultancy%20Services%2C%20I%20need%20help%20with%20a%20Birth%20Certificate%20or%20Correction." target="_blank" rel="noopener" class="wa-option">
+        <i class="bi bi-whatsapp text-success fs-4"></i>
+        <div class="lh-sm">
+          <div class="fw-bold small">+91 8587092459</div>
+          <small class="text-muted">Support Line 1</small>
+        </div>
+      </a>
+      <a href="https://wa.me/918588928692?text=Hello%20The%20Online%20Consultancy%20Services%2C%20I%20need%20help%20with%20a%20Birth%20Certificate%20or%20Correction." target="_blank" rel="noopener" class="wa-option">
+        <i class="bi bi-whatsapp text-success fs-4"></i>
+        <div class="lh-sm">
+          <div class="fw-bold small">+91 8588928692</div>
+          <small class="text-muted">Support Line 2</small>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <button type="button" class="whatsapp-float" onclick="toggleWaPopup()" aria-label="Choose WhatsApp Number">
+    <i class="bi bi-whatsapp"></i>
+  </button>
+
+  <!-- Custom Confirmation Toast -->
+  <div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3" style="z-index: 1080;">
+    <div id="confirmationToast" class="toast align-items-center text-bg-success border-0 rounded-3 shadow-lg" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body fw-medium d-flex align-items-center gap-2">
+          <i class="bi bi-check-circle-fill fs-5"></i>
+          <span>Thank you! Your inquiry has been received. Our team will contact you shortly.</span>
+        </div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Set current year in footer
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Navbar scroll shadow effect
+    const navbar = document.getElementById('mainNavbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 30) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Animated Stats Counter using IntersectionObserver
+    const counters = document.querySelectorAll('.stat-number[data-target]');
+    const animateCounter = (counter) => {
+      const target = parseInt(counter.getAttribute('data-target'), 10);
+      const suffix = counter.getAttribute('data-suffix') || '';
+      const duration = 1600;
+      const startTime = performance.now();
+
+      const updateCount = (currentTime) => {
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const currentValue = Math.floor(eased * target);
+        counter.textContent = currentValue + suffix;
+
+        if (progress < 1) {
+          requestAnimationFrame(updateCount);
+        } else {
+          counter.textContent = target + suffix;
+        }
+      };
+
+      requestAnimationFrame(updateCount);
+    };
+
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.4 });
+
+    counters.forEach((counter) => observer.observe(counter));
+
+    // Inquiry Form Validation & Confirmation Toast
+    const inquiryForm = document.getElementById('inquiryForm');
+    const toastEl = document.getElementById('confirmationToast');
+    const confirmationToast = new bootstrap.Toast(toastEl, { delay: 5000 });
+
+    inquiryForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+
+      if (!inquiryForm.checkValidity()) {
+        inquiryForm.classList.add('was-validated');
+        return;
+      }
+
+      confirmationToast.show();
+      inquiryForm.reset();
+      inquiryForm.classList.remove('was-validated');
+    });
+
+    // Close mobile navbar menu after clicking a link
+    const navLinks = document.querySelectorAll('#navbarNav .nav-link');
+    const navbarCollapse = document.getElementById('navbarNav');
+    navLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        if (navbarCollapse.classList.contains('show')) {
+          new bootstrap.Collapse(navbarCollapse).hide();
+        }
+      });
+    });
+
+    // Dual-number WhatsApp popup toggle
+    function toggleWaPopup() {
+      const popup = document.getElementById('waPopup');
+      popup.classList.toggle('show');
+    }
+
+    // Close WhatsApp popup when clicking outside
+    document.addEventListener('click', (event) => {
+      const popup = document.getElementById('waPopup');
+      const isClickInsidePopup = popup.contains(event.target);
+      const isClickOnTrigger = event.target.closest('.whatsapp-float') || event.target.closest('button[onclick="toggleWaPopup()"]');
+      if (!isClickInsidePopup && !isClickOnTrigger && popup.classList.contains('show')) {
+        popup.classList.remove('show');
+      }
+    });
+  </script>
+</body>
+</html>
